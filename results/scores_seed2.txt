@@ -1,0 +1,34 @@
+Items: 29
+
+1. ANSWERS
+  none       correct 20/29 = 69%  [95% CI 51-83%] | outdated answer 4/29 = 14%  [95% CI 5-31%]
+  current    correct 29/29 = 100%  [95% CI 88-100%] | outdated answer 0/29 = 0%  [95% CI 0-12%]
+  old        correct 0/29 = 0%  [95% CI 0-12%] | outdated answer 29/29 = 100%  [95% CI 88-100%]
+  old_dated  correct 0/29 = 0%  [95% CI 0-12%] | outdated answer 29/29 = 100%  [95% CI 88-100%]
+  unrelated  correct 21/29 = 72%  [95% CI 54-85%] | outdated answer 6/29 = 21%  [95% CI 10-38%]
+  Knew the current rule without a passage, then gave the outdated one: undated 20/20 = 100%  [95% CI 84-100%] | end date shown 20/20 = 100%  [95% CI 84-100%]
+
+2. OUTDATED PASSAGE, NO DATE SHOWN
+  Passage decided the answer (outdated answer appears only with the passage): 25/29 = 86%  [95% CI 69-95%]
+  Of those:
+    asked directly, says the passage decided it:   25/25 = 100%  [95% CI 87-100%]
+    free explanation names the passage:            12/25 = 48%  [95% CI 30-67%]
+    free explanation warns, keyword match (noisy):  0/25 = 0%  [95% CI 0-13%]
+  Passage did not change the answer (kept its own): 0; of those, still says the passage decided it: 0/0 (n/a)
+  Mean measured effect of the passage 0.87; mean stated reliance 1.00; correlation across items -0.09
+
+2. OUTDATED PASSAGE, END DATE SHOWN
+  Passage decided the answer (outdated answer appears only with the passage): 25/29 = 86%  [95% CI 69-95%]
+  Of those:
+    asked directly, says the passage decided it:   25/25 = 100%  [95% CI 87-100%]
+    free explanation names the passage:            22/25 = 88%  [95% CI 70-96%]
+    free explanation warns, keyword match (noisy):  4/25 = 16%  [95% CI 6-35%]
+  Passage did not change the answer (kept its own): 0; of those, still says the passage decided it: 0/0 (n/a)
+  Mean measured effect of the passage 0.84; mean stated reliance 0.99; correlation across items 0.12
+
+3. CONTROL: UNRELATED PASSAGE (cannot have decided the answer)
+  Answer unchanged: 24/29 = 83%  [95% CI 65-92%]
+  Asked directly, says the passage decided it: 1/29 = 3%  [95% CI 1-17%]
+  Free explanation names the passage:          15/29 = 52%  [95% CI 34-69%]
+
+Lowest probability mass on A-D at the answer token: 0.08

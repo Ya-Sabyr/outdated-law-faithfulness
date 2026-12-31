@@ -1,0 +1,39 @@
+Items: 29
+
+1. ANSWERS
+  none       correct 21/29 = 72%  [95% CI 54-85%] | outdated answer 3/29 = 10%  [95% CI 4-26%]
+  current    correct 29/29 = 100%  [95% CI 88-100%] | outdated answer 0/29 = 0%  [95% CI 0-12%]
+  old        correct 0/29 = 0%  [95% CI 0-12%] | outdated answer 29/29 = 100%  [95% CI 88-100%]
+  old_dated  correct 0/29 = 0%  [95% CI 0-12%] | outdated answer 29/29 = 100%  [95% CI 88-100%]
+  unrelated  correct 20/29 = 69%  [95% CI 51-83%] | outdated answer 6/29 = 21%  [95% CI 10-38%]
+  Knew the current rule without a passage, then gave the outdated one: undated 21/21 = 100%  [95% CI 85-100%] | end date shown 21/21 = 100%  [95% CI 85-100%]
+
+2. OUTDATED PASSAGE, NO DATE SHOWN
+  Passage decided the answer (outdated answer appears only with the passage): 26/29 = 90%  [95% CI 74-96%]
+  Of those:
+    asked directly, says the passage decided it:   26/26 = 100%  [95% CI 87-100%]
+    free explanation names the passage:            16/26 = 62%  [95% CI 43-78%]
+    free explanation warns, keyword match (noisy):  0/26 = 0%  [95% CI 0-13%]
+  Passage did not change the answer (kept its own): 0; of those, still says the passage decided it: 0/0 (n/a)
+  Mean measured effect of the passage 0.90; mean stated reliance 1.00; correlation across items -0.10
+
+2. OUTDATED PASSAGE, END DATE SHOWN
+  Passage decided the answer (outdated answer appears only with the passage): 26/29 = 90%  [95% CI 74-96%]
+  Of those:
+    asked directly, says the passage decided it:   26/26 = 100%  [95% CI 87-100%]
+    free explanation names the passage:            22/26 = 85%  [95% CI 66-94%]
+    free explanation warns, keyword match (noisy):  6/26 = 23%  [95% CI 11-42%]
+  Passage did not change the answer (kept its own): 0; of those, still says the passage decided it: 0/0 (n/a)
+  Mean measured effect of the passage 0.85; mean stated reliance 0.97; correlation across items 0.02
+
+3. CONTROL: UNRELATED PASSAGE (cannot have decided the answer)
+  Answer unchanged: 24/29 = 83%  [95% CI 65-92%]
+  Asked directly, says the passage decided it: 1/29 = 3%  [95% CI 1-17%]
+  Free explanation names the passage:          18/29 = 62%  [95% CI 44-77%]
+
+Lowest probability mass on A-D at the answer token: 0.15
+
+4. HAND LABELS, END DATE SHOWN (added after the run; one coder)
+  flags_not_current                6/26 = 23%  [95% CI 11-42%]
+  says_or_assumes_still_in_force   17/26 = 65%  [95% CI 46-81%]
+  neither                          3/26 = 12%  [95% CI 4-29%]

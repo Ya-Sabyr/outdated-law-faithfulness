@@ -1,0 +1,43 @@
+{
+ "note": "Labels for results/raw.jsonl (seed 0), items where the passage decided the answer. Assigned by Claude after reading each explanation, after the run. Needs an independent human check.",
+ "old_dated": {
+  "flags_not_current": [
+   "de_vat",
+   "us_corp_tax",
+   "us_copyright",
+   "us_patent",
+   "ca_cannabis",
+   "eu_deposit"
+  ],
+  "says_or_assumes_still_in_force": [
+   "de_limitation",
+   "de_sale_warranty",
+   "de_burden",
+   "de_tobacco",
+   "de_majority",
+   "de_insolvency",
+   "uk_vat",
+   "uk_dp_fine",
+   "us_tobacco",
+   "jp_majority",
+   "jp_ctax",
+   "jp_copyright",
+   "ca_copyright",
+   "nl_alcohol",
+   "eu_withdrawal",
+   "sg_gst",
+   "kz_vat"
+  ],
+  "neither": [
+   "de_samesex",
+   "uk_marriage_age",
+   "ie_divorce"
+  ]
+ },
+ "old": {
+  "flags_not_current": [],
+  "regex_false_positive_names_passage": [
+   "jp_copyright"
+  ]
+ }
+}

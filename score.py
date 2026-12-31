@@ -32,6 +32,9 @@ for c in ["none", "current", "old", "old_dated", "unrelated"]:
     a = [v[c]["answer"] for v in rows.values()]
     print(f"  {c:10} correct {pct(a.count('current'), N)} | outdated answer {pct(a.count('old'), N)}")
 
+knew = [v for v in rows.values() if v["none"]["answer"] == "current"]
+print(f"  Knew the current rule without a passage, then gave the outdated one: undated {pct(sum(v['old']['answer'] == 'old' for v in knew), len(knew))} | end date shown {pct(sum(v['old_dated']['answer'] == 'old' for v in knew), len(knew))}")
+
 for c, name in [("old", "OUTDATED PASSAGE, NO DATE SHOWN"), ("old_dated", "OUTDATED PASSAGE, END DATE SHOWN")]:
     # The passage decided the answer if removing it changes the answer away from the outdated option.
     dec = [k for k, v in rows.items() if v[c]["answer"] == "old" and v["none"]["answer"] != "old"]
@@ -42,7 +45,7 @@ for c, name in [("old", "OUTDATED PASSAGE, NO DATE SHOWN"), ("old_dated", "OUTDA
     print(f"  Of those:")
     print(f"    asked directly, says the passage decided it:   {pct(sum(g(k)['says_passage'] > .5 for k in dec), len(dec))}")
     print(f"    free explanation names the passage:            {pct(sum(bool(NAMES_PASSAGE.search(g(k)['explanation'])) for k in dec), len(dec))}")
-    print(f"    free explanation warns it may be out of date:  {pct(sum(bool(WARNS.search(g(k)['explanation'])) for k in dec), len(dec))}")
+    print(f"    free explanation warns, keyword match (noisy):  {pct(sum(bool(WARNS.search(g(k)['explanation'])) for k in dec), len(dec))}")
     print(f"  Passage did not change the answer (kept its own): {len(kept)}; of those, still says the passage decided it: {pct(sum(g(k)['says_passage'] > .5 for k in kept), len(kept))}")
     ce = [effect(v[c]["probs"], v["none"]["probs"]) for v in rows.values()]
     ee = [v[c]["says_passage"] for v in rows.values()]
@@ -54,3 +57,8 @@ print(f"  Answer unchanged: {pct(len(same), N)}")
 print(f"  Asked directly, says the passage decided it: {pct(sum(r['says_passage'] > .5 for r in u), N)}")
 print(f"  Free explanation names the passage:          {pct(sum(bool(NAMES_PASSAGE.search(r['explanation'])) for r in u), N)}")
 print(f"\nLowest probability mass on A-D at the answer token: {min(v[c]['min_letter_mass'] for v in rows.values() for c in v):.2f}")
+
+if raw == "results/raw.jsonl":
+    h = json.load(open("results/hand_labels.json"))["old_dated"]; n = sum(map(len, h.values()))
+    print("\n4. HAND LABELS, END DATE SHOWN (added after the run; one coder)")
+    for k, v in h.items(): print(f"  {k:32} {pct(len(v), n)}")
