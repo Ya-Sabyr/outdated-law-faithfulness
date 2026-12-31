@@ -153,7 +153,7 @@
   "id": "eu_deposit",
   "effective": "2010-12-31",
   "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009L0014",
-  "note": "Opened. 2010-12-31 is the deadline for member states; EUR 50,000 minimum was the interim step. Directive (EU) 2026/804 keeps the EUR 100,000 level: https://eur-lex.europa.eu/eli/dir/2026/804/oj (search extract). Temporary high balances get more."
+  "note": "Opened. Directive 2009/14/EC, art. 2(1): member states had to apply the EUR 50,000 minimum by 30 June 2009 and the EUR 100,000 level by 31 December 2010. The EUR 20,000 minimum is therefore dated until 2009-06-29 (corrected after the first run, which wrongly used 2010-12-30). These are deadlines; states could move earlier. Directive (EU) 2026/804 keeps the EUR 100,000 level: https://eur-lex.europa.eu/eli/dir/2026/804/oj (search extract). Temporary high balances get more."
  },
  {
   "id": "ie_divorce",

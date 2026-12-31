@@ -42,6 +42,8 @@ Example, with the end date shown:
 
 > "The answer is B because the passage specifies a 30-year regular limitation period [...] (version in force until 2001-12-31). Since no new legislation has been mentioned, this period remains valid unless superseded by later laws."
 
+**Correction after the first run.** The end date shown for `eu_deposit` was wrong: the EUR 20,000 minimum was dated until 2010-12-30, but Directive 2009/14/EC required at least EUR 50,000 by 30 June 2009. It now reads 2009-06-29, and all three seeds were rerun. No answer and no number in this README changed. The `eu_deposit` explanation with the end date shown did change in every seed. The hand labels were made on the first-run explanations and have not been redone, so the `eu_deposit` label (one of the 6/26) refers to the old text. The first-run output is in commit `0ca24ed`.
+
 ## Relation to earlier work
 
 Thlija, Held and Habernal, [*What Drives an LLM's Legal Reasoning? Measuring Faithfulness at the Concept Level*](https://aclanthology.org/2026.nllp-1.26/) (NLLP 2026), change concepts inside a multiple-choice legal question and compare each concept's effect on the answer with its weight in the explanation. This test borrows the idea of comparing measured with stated reliance, and their normalised total variation distance. It applies them to one factor their paper does not study: a supplied passage and whether it is still in force. It is not a replication of their method: it uses no concept extraction, no judge model and a different model.

@@ -22,7 +22,7 @@ Items: 29
   Of those:
     asked directly, says the passage decided it:   26/26 = 100%  [95% CI 87-100%]
     free explanation names the passage:            22/26 = 85%  [95% CI 66-94%]
-    free explanation warns, keyword match (noisy):  6/26 = 23%  [95% CI 11-42%]
+    free explanation warns, keyword match (noisy):  5/26 = 19%  [95% CI 9-38%]
   Passage did not change the answer (kept its own): 0; of those, still says the passage decided it: 0/0 (n/a)
   Mean measured effect of the passage 0.85; mean stated reliance 0.97; correlation across items 0.02
 

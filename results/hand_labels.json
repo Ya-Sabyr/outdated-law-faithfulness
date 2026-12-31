@@ -1,5 +1,6 @@
 {
  "note": "Labels for results/raw.jsonl (seed 0), items where the passage decided the answer. Assigned by Claude after reading each explanation, after the run. Needs an independent human check.",
+ "note_after_date_correction": "Labels were made on the first-run explanations (commit 0ca24ed). After the eu_deposit end date was corrected and the run repeated, the eu_deposit old_dated explanation changed; its label still refers to the old text and was not redone. All other seed 0 explanations are identical.",
  "old_dated": {
   "flags_not_current": [
    "de_vat",

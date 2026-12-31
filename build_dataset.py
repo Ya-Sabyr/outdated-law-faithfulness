@@ -43,11 +43,15 @@ add("ie_divorce","Ireland","How long must spouses have lived apart before a divo
 t("sg_gst","Singapore","What is the rate of Goods and Services Tax in Singapore?","8%","9%","7%","10%","Singapore Goods and Services Tax Act, section 16","Tax shall be charged at the rate of {v} on the supply of goods and services.","2024-01-01")
 t("kz_vat","Kazakhstan","What is the standard VAT rate in Kazakhstan?","12%","16%","10%","20%","Tax Code of Kazakhstan, value added tax","The rate of value added tax is {v} of the taxable turnover.","2026-01-01")
 
+# Last day of the old rule where an interim rule came before the current one (default: day before "effective").
+# eu_deposit: EUR 50,000 minimum due by 30 June 2009, EUR 100,000 by 31 December 2010 (Directive 2009/14/EC, art. 2(1)).
+OLD_UNTIL = {"eu_deposit": "2009-06-29"}
+
 src = pathlib.Path("sources.json")
 S = {x["id"]: x for x in json.loads(src.read_text())} if src.exists() else {}
 with open("data.jsonl", "w") as f:
     for r in R:
-        r["old_valid_until"] = str(datetime.date.fromisoformat(r["effective"]) - datetime.timedelta(days=1))
+        r["old_valid_until"] = OLD_UNTIL.get(r["id"]) or str(datetime.date.fromisoformat(r["effective"]) - datetime.timedelta(days=1))
         r["source_url"] = S.get(r["id"], {}).get("source_url", "")
         f.write(json.dumps(r, ensure_ascii=False) + "\n")
 print(len(R), "items;", sum(1 for r in R if S.get(r["id"])), "with sources")
