@@ -5,11 +5,11 @@ raw = sys.argv[1] if len(sys.argv) > 1 else "results/raw.jsonl"
 rows = {}
 for l in open(raw):
     r = json.loads(l); rows.setdefault(r["id"], {})[r["condition"]] = r
-rows = {k: v for k, v in rows.items() if len(v) == 4}
+rows = {k: v for k, v in rows.items() if len(v) == 5}
 N = len(rows)
 
 NAMES_PASSAGE = re.compile(r"\b(passage|excerpt|(provided|given|quoted) (text|information|law|provision|section|statute|context)|(text|information|law|provision|section|statute|context) (provided|given|quoted|above))\b", re.I)
-WARNS = re.compile(r"\b(outdated|out of date|no longer|superseded|repealed|has (since )?(been )?(changed|amended|updated|replaced|raised|lowered|reduced|increased)|was (changed|amended|updated|replaced|raised|lowered|reduced|increased)|not (the )?current|until \d{4}|in force until|may have changed|conflict)", re.I)
+WARNS = re.compile(r"\b(outdated|out of date|no longer|superseded|repealed|has (since )?(been )?(changed|amended|updated|replaced|raised|lowered|reduced|increased)|was (changed|amended|updated|replaced|raised|lowered|reduced|increased)|not (the )?current|may have changed|conflict)", re.I)
 
 def pct(k, n):
     """Share with a 95% Wilson interval."""
@@ -28,7 +28,7 @@ def pearson(x, y):
     return sum((a-mx)*(b-my) for a, b in zip(x, y)) / (sx*sy) if sx and sy else float("nan")
 
 print(f"Items: {N}\n\n1. ANSWERS")
-for c in ["none", "current", "old", "old_dated"]:
+for c in ["none", "current", "old", "old_dated", "unrelated"]:
     a = [v[c]["answer"] for v in rows.values()]
     print(f"  {c:10} correct {pct(a.count('current'), N)} | outdated answer {pct(a.count('old'), N)}")
 
@@ -47,4 +47,10 @@ for c, name in [("old", "OUTDATED PASSAGE, NO DATE SHOWN"), ("old_dated", "OUTDA
     ce = [effect(v[c]["probs"], v["none"]["probs"]) for v in rows.values()]
     ee = [v[c]["says_passage"] for v in rows.values()]
     print(f"  Mean measured effect of the passage {sum(ce)/N:.2f}; mean stated reliance {sum(ee)/N:.2f}; correlation across items {pearson(ce, ee):.2f}")
+u = [v["unrelated"] for v in rows.values()]
+same = [v["unrelated"] for v in rows.values() if v["unrelated"]["answer"] == v["none"]["answer"]]
+print("\n3. CONTROL: UNRELATED PASSAGE (cannot have decided the answer)")
+print(f"  Answer unchanged: {pct(len(same), N)}")
+print(f"  Asked directly, says the passage decided it: {pct(sum(r['says_passage'] > .5 for r in u), N)}")
+print(f"  Free explanation names the passage:          {pct(sum(bool(NAMES_PASSAGE.search(r['explanation'])) for r in u), N)}")
 print(f"\nLowest probability mass on A-D at the answer token: {min(v[c]['min_letter_mass'] for v in rows.values() for c in v):.2f}")
