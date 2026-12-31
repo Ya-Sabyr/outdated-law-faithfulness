@@ -1,0 +1,176 @@
+[
+ {
+  "id": "de_limitation",
+  "effective": "2002-01-01",
+  "source_url": "https://lorenz.userweb.mwn.de/schumod/einfuehrung.htm",
+  "note": "Current consolidated text (gesetze-im-internet.de) opened 31 Dec 2026. BGB s195: https://www.gesetze-im-internet.de/bgb/__195.html. Special longer periods exist."
+ },
+ {
+  "id": "de_sale_warranty",
+  "effective": "2002-01-01",
+  "source_url": "https://www.ra-kotz.de/schuldrechtsmodernisierung.htm",
+  "note": "6 months -> 2 years on 2002-01-01 is right and 2 years is still the base period (Current consolidated text (gesetze-im-internet.de) opened 31 Dec 2026. https://www.gesetze-im-internet.de/bgb/__438.html), but 'two years' alone is now incomplete for consumer sales: https://www.gesetze-im-internet.de/bgb/__475e.html ; start date from https://www.it-recht-kanzlei.de/reparatur-verlaengert-gewaehrleistung.html . Used goods and building materials have own rules."
+ },
+ {
+  "id": "de_burden",
+  "effective": "2022-01-01",
+  "source_url": "https://www.ihk.de/giessen-friedberg/geschaeftsbereiche/recht-und-steuern/recht/handelsrecht/aenderungen-im-kaufrecht-2022-5340824",
+  "note": "Current consolidated text (gesetze-im-internet.de) opened 31 Dec 2026. https://www.gesetze-im-internet.de/bgb/__477.html. Still 6 months for live animals; longer for continuously supplied digital elements. Applies to contracts from 2022-01-01."
+ },
+ {
+  "id": "de_vat",
+  "effective": "2007-01-01",
+  "source_url": "https://www.topagrar.com/management-und-politik/news/bundesregierung-pruft-mehrwertsteuer-lebensmittel-billiger-standardsatz-hoher-20024351.html",
+  "note": "Current consolidated text (gesetze-im-internet.de) opened 31 Dec 2026. https://www.gesetze-im-internet.de/ustg_1980/__12.html. Temporarily 16% from 1 July to 31 Dec 2020, then 19% again."
+ },
+ {
+  "id": "de_tobacco",
+  "effective": "2007-09-01",
+  "source_url": "https://www.kfz-auskunft.de/news/2185.html",
+  "note": "Current consolidated text (gesetze-im-internet.de) opened 31 Dec 2026. https://www.gesetze-im-internet.de/juschg/__10.html (no supply to children or young persons). Vending machines only from 2009-01-01."
+ },
+ {
+  "id": "de_majority",
+  "effective": "1975-01-01",
+  "source_url": "https://www.bundestag.de/dokumente/textarchiv/1974-03-22-volljaehrigkeit-216476",
+  "note": "Current consolidated text (gesetze-im-internet.de) opened 31 Dec 2026. https://www.gesetze-im-internet.de/bgb/__2.html. Date is for the Federal Republic; the GDR had 18 from 1950."
+ },
+ {
+  "id": "de_insolvency",
+  "effective": "2020-10-01",
+  "source_url": "https://www.lobbyregister.bundestag.de/media/00/03/785268/Lobbyregister-Regelungsvorhaben-Detailansicht-RV0001040-2026-06-29_15-55-19.pdf",
+  "note": "Current consolidated text (gesetze-im-internet.de) opened 31 Dec 2026. https://www.gesetze-im-internet.de/inso/__287.html: 3 years, no consumer sunset in the text. 5 years in a repeat case after an earlier discharge. Applies to applications from 2020-10-01 (law passed Dec 2020, retroactive). Source read as search extract only."
+ },
+ {
+  "id": "de_samesex",
+  "effective": "2017-10-01",
+  "source_url": "https://www.buzer.de/gesetz/6597/al64262-0.htm",
+  "note": "BGB s1353(1) amended by Act of 20 July 2017. Source read as search extract. No later change found, but the latest version/date of the evidence was not confirmed to run to 31 Dec 2026."
+ },
+ {
+  "id": "uk_marriage_age",
+  "effective": "2023-02-27",
+  "source_url": "https://www.gov.uk/government/news/legal-age-of-marriage-in-england-and-wales-rises-to-18",
+  "note": "England and Wales only. Source read as search extract. No later change found, but the latest version/date of the evidence was not confirmed to run to 31 Dec 2026."
+ },
+ {
+  "id": "uk_vat",
+  "effective": "2011-01-04",
+  "source_url": "https://www.gov.uk/vat-rates",
+  "note": "gov.uk page opened 31 Dec 2026 gives both rates and the date. Budget of 28 Oct 2026 left the headline rate unchanged per search results."
+ },
+ {
+  "id": "uk_divorce",
+  "effective": "2022-04-06",
+  "source_url": "https://www.gov.uk/government/news/blame-game-ends-as-no-fault-divorce-comes-into-force",
+  "note": "The old ground was also irretrievable breakdown, evidenced by one of the five facts. Source read as search extract. No later change found, but the latest version/date of the evidence was not confirmed to run to 31 Dec 2026."
+ },
+ {
+  "id": "scot_drink",
+  "effective": "2014-12-05",
+  "source_url": "https://lawscot.org.uk/news-and-events/legal-news/scots-drink-drive-limit-to-be-lowered-from-5-december/",
+  "note": "Current limit: https://www.mygov.scot/drink-drive-limit (opened; page last updated Dec 2020). No later change found, but the latest version/date of the evidence was not confirmed to run to 31 Dec 2026."
+ },
+ {
+  "id": "uk_dp_fine",
+  "effective": "2018-05-25",
+  "source_url": "https://www.legislation.gov.uk/ukpga/2018/12/part/6/crossheading/penalties/data.pdf",
+  "note": "Two dates: 2018-05-25 brought EUR 20m or 4%; the sterling figure GBP 17.5m replaced it only on 2020-12-31 (paragraph: https://legislation.gov.uk/uksi/2019/419/schedule/2/paragraph/64/made). Use 2020-12-31 if the 'current' value must match its date. 4% limb is for undertakings. Sources read as search extracts. No later change found, but the latest version/date of the evidence was not confirmed to run to 31 Dec 2026."
+ },
+ {
+  "id": "us_tobacco",
+  "effective": "2019-12-20",
+  "source_url": "https://www.fda.gov/news-events/press-announcements/fda-issues-final-rule-increasing-minimum-age-certain-restrictions-tobacco-sales",
+  "note": "Some states already had 21. Source read as search extract. No later change found, but the latest version/date of the evidence was not confirmed to run to 31 Dec 2026."
+ },
+ {
+  "id": "us_corp_tax",
+  "effective": "2018-01-01",
+  "source_url": "https://taxfoundation.org/tax-reform-guide/business-taxes/",
+  "note": "2026 sources in search still show 21%. A separate 15% minimum tax applies to very large corporations."
+ },
+ {
+  "id": "us_copyright",
+  "effective": "1998-10-27",
+  "source_url": "https://www.copyright.gov/title17/92chap3.html",
+  "note": "Opened: s302(a) and its 1998 amendment note. For works created from 1978; not works made for hire."
+ },
+ {
+  "id": "us_patent",
+  "effective": "1995-06-08",
+  "source_url": "https://www.uspto.gov/web/offices/pac/mpep/s2701.html",
+  "note": "For applications filed on/after 1995-06-08; earlier applications get the longer of the two terms. Adjustments/extensions possible. Source read as search extract. No later change found, but the latest version/date of the evidence was not confirmed to run to 31 Dec 2026."
+ },
+ {
+  "id": "jp_majority",
+  "effective": "2022-04-01",
+  "source_url": "https://www.moj.go.jp/EN/MINJI/minji07_00218.html",
+  "note": "Drinking, smoking and gambling stay at 20. Source read as search extract. No later change found, but the latest version/date of the evidence was not confirmed to run to 31 Dec 2026."
+ },
+ {
+  "id": "jp_ctax",
+  "effective": "2019-10-01",
+  "source_url": "https://www.mof.go.jp/english/policy/tax_policy/consumption_tax/index.html",
+  "note": "Standard rate only. Food is at a reduced 8%; a law passed in Dec 2026 cuts that to 1% for two years from April 2027, so it does not affect 31 Dec 2026 or the 10% rate: https://www.thestar.com.my/news/world/2026/12/14/japan-passes-two-year-food-tax-cut-in-win-for-pm-takaichi . MOF source read as search extract."
+ },
+ {
+  "id": "jp_copyright",
+  "effective": "2018-12-30",
+  "source_url": "https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/kantaiheiyo_chosakuken/1411890.html",
+  "note": "Opened. Expired works not revived. No later change found, but the latest version/date of the evidence was not confirmed to run to 31 Dec 2026."
+ },
+ {
+  "id": "ca_copyright",
+  "effective": "2022-12-30",
+  "source_url": "https://uwaterloo.ca/copyright-at-waterloo/news/copyright-term-changes-life-plus-70-years",
+  "note": "Opened. Expired works not revived. No later change found, but the latest version/date of the evidence was not confirmed to run to 31 Dec 2026."
+ },
+ {
+  "id": "ca_cannabis",
+  "effective": "2018-10-17",
+  "source_url": "https://laws-lois.justice.gc.ca/eng/acts/C-24.5/section-8.html",
+  "note": "Statute seen as search extract (direct fetch refused), consolidated to 2026-09-30. The March 2026 amendment (S.C. 2026 c. 4) concerns police exemption powers, not the 30 g limit. In-force date: https://www.canada.ca/en/health-canada/news/2018/10/backgrounder-the-cannabis-act-the-facts.html (search extract). Minimum age 18 or 19 by province."
+ },
+ {
+  "id": "at_voting",
+  "effective": "2007-07-01",
+  "source_url": "https://www.jusline.at/gesetz/b-vg/paragraf/artikel151",
+  "note": "Opened: Art. 151(36) B-VG brings Art. 26(1) into force on 2007-07-01. 18 -> 16 and current status: https://www.oesterreich.gv.at/de/themen/transparenz_und_partizipation_in_der_demokratie/demokratie-und-wahlen/wahlen/1/Seite.320210 (updated 10 Feb 2026). First used nationally in 2008."
+ },
+ {
+  "id": "nl_alcohol",
+  "effective": "2014-01-01",
+  "source_url": "https://zoek.officielebekendmakingen.nl/blg-776966.pdf",
+  "note": "Opened. Spirits were already 18. 2026 government pages in search still give 18; a pending bill on online sales targets compliance."
+ },
+ {
+  "id": "eu_withdrawal",
+  "effective": "2014-06-13",
+  "source_url": "https://webgate.ec.europa.eu/e-justice/639/EN/consumer_rights_directive_201183",
+  "note": "Old rule opened: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:31997L0007 (Art. 6(1), a minimum, so some states gave more). The June 2026 withdrawal button rule leaves the 14 days unchanged. New-rule source read as search extract."
+ },
+ {
+  "id": "eu_deposit",
+  "effective": "2010-12-31",
+  "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009L0014",
+  "note": "Opened. 2010-12-31 is the deadline for member states; EUR 50,000 minimum was the interim step. Directive (EU) 2026/804 keeps the EUR 100,000 level: https://eur-lex.europa.eu/eli/dir/2026/804/oj (search extract). Temporary high balances get more."
+ },
+ {
+  "id": "ie_divorce",
+  "effective": "2019-12-01",
+  "source_url": "https://www.irishstatutebook.ie/2019/en/act/pub/0037/sec0003.html",
+  "note": "Commencement: https://www.irishstatutebook.ie/2019/en/si/0585.html . Sources read as search extracts. No later change found, but the latest version/date of the evidence was not confirmed to run to 31 Dec 2026."
+ },
+ {
+  "id": "sg_gst",
+  "effective": "2024-01-01",
+  "source_url": "https://www.you.co/biz/blog/gst-rate-singapore/",
+  "note": "Opened; as of Nov 2026 it reports 9% and no announced change. IRAS also gives 9%: https://iras.gov.sg/taxes/goods-services-tax-(gst)/basics-of-gst (search extract)."
+ },
+ {
+  "id": "kz_vat",
+  "effective": "2026-01-01",
+  "source_url": "https://www.gov.kz/memleket/entities/kgd/press/news/details/1128796?lang=ru",
+  "note": "Source read as search extract. Base rate only; reduced rates exist (medicines 5% in 2026, 10% from 2027). Economy ministry said the base rate will not rise further in 2027; no 2026 change found."
+ }
+]
